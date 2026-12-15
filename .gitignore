@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+train-test.csv
+validation.csv
+validation-predictions-template.csv
